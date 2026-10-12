@@ -12,7 +12,7 @@
 
 ⭐ **[kc-secure-repo-template](https://github.com/CaseyLabs/kc-secure-repo-template)** - A security-hardened repo template for new GitHub projects
 
-⭐ **[MailPong](https://github.com/CaseyLabs/Mailven)** - Email client that works like a chat messenger app, built on Aerion
+⭐ **[Mailven](https://github.com/CaseyLabs/Mailven)** - Email client that works like a chat messenger app, built on Aerion
 
 ⭐ **[kcNotes](https://github.com/CaseyLabs/kcNotes)** - A content management system (CMS) built with Go + HTMX + SQLite
 
