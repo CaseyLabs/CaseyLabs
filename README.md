@@ -30,6 +30,10 @@
 
 Git commits and tags are signed with a dedicated SSH signing key.
 
-SSH signing key fingerprint:
+Current SSH signing key (RSA-4096, since 2026-12-16):
+
+`SHA256:+WHb5WpPYoxAHmqCNRHgjPmLJvYobRdUoItNvg0qLQg`
+
+Previous key (Ed25519, retired 2026-12-16; it signed earlier commits):
 
 `SHA256:vu9+eHRC72Kgnpm6NuQEX6HeOAO+NQWmUtthP9Rq66w`
